@@ -251,7 +251,7 @@ function analyzeAndSyncFromMasterPeta() {
       path: path,
       pathNorm: normalizeText_(path),
       fileId: fileId,
-      driveUrl: "https://drive.google.com/file/d/" + fileId + "/view",
+      driveUrl: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" + fileId + "/view",
       modMs: modMs,
       modDisp: modDisp,
       isSerialBookFinal: isSerialBookFolder && !/master/i.test(name),
@@ -960,7 +960,7 @@ function syncLaguDanPosterFromDrive() {
     const item = {
       id: f.getId(),
       name: name,
-      url: "https://drive.google.com/file/d/" + f.getId() + "/view?usp=drivesdk",
+      url: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" + f.getId() + "/view?usp=drivesdk",
       updated: f.getLastUpdated().getTime()
     };
     if (/\.mp3$/i.test(low)) found.mp3.push(item);
