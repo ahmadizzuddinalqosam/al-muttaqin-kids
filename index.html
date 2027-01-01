@@ -160,7 +160,7 @@ h1 span { color: var(--cobalt); text-decoration: underline wavy var(--sun) 4px; 
   box-shadow: 5px 5px 0 var(--ink); text-align: center;
 }
 .book-card img { width: 100%; aspect-ratio: 148/210; object-fit: cover; border-radius: 10px; border: 2px solid var(--ink); margin-bottom: 10px; }
-.book-card h4 { font-family: 'Fredoka', sans-serif; font-size: 1rem; }
+.book-card h3 { font-family: 'Fredoka', sans-serif; font-size: 1rem; }
 @media (max-width: 800px) { .scrap-grid, .book-row { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 500px) { .scrap-grid, .book-row { grid-template-columns: 1fr; } }
 
@@ -414,10 +414,10 @@ a[href*="Game-"]:hover { transform: translateY(-5px) scale(1.015) !important; }
     </div>
 
     <div class="book-row">
-      <div class="book-card"><img src="./cover-iqro-final.jpg" alt="Buku Iqro"><h4>Buku Panduan Iqro</h4></div>
-      <div class="book-card"><img src="./cover-juzamma-final.jpg" alt="Buku Juz Amma"><h4>Juz 'Amma Ceria</h4></div>
-      <div class="book-card"><img src="./cover-imla-final.jpg" alt="Buku Imla"><h4>Latihan Imla &amp; Menulis</h4></div>
-      <div class="book-card"><img src="./cover-seri-adab-final.jpg" alt="Seri Adab 01"><h4>Seri 18 Buku Adab Anak</h4></div>
+      <div class="book-card"><img src="./cover-iqro-final.jpg" alt="Buku Iqro"><h3>Buku Panduan Iqro</h3></div>
+      <div class="book-card"><img src="./cover-juzamma-final.jpg" alt="Buku Juz Amma"><h3>Juz 'Amma Ceria</h3></div>
+      <div class="book-card"><img src="./cover-imla-final.jpg" alt="Buku Imla"><h3>Latihan Imla &amp; Menulis</h3></div>
+      <div class="book-card"><img src="./cover-seri-adab-final.jpg" alt="Seri Adab 01"><h3>Seri 18 Buku Adab Anak</h3></div>
     </div>
   </section>
 
@@ -433,7 +433,7 @@ a[href*="Game-"]:hover { transform: translateY(-5px) scale(1.015) !important; }
 <label class="mk-chk-row"><input type="checkbox" class="mk-p-chk" data-idx="2"><span>Membaca Iqro / Al-Qur'an Hari Ini</span></label>
 <label class="mk-chk-row"><input type="checkbox" class="mk-p-chk" data-idx="3"><span>Merapikan Sandal & Buku Setelah Belajar</span></label>
   </div>
-  <input type="text" class="mk-p-input" id="mk-p-memo" placeholder="Tulis satu catatan atau doa pribadi untuk disimpan di perangkat ini...">
+  <input type="text" class="mk-p-input" id="mk-p-memo" aria-label="Catatan atau doa pribadi" placeholder="Tulis satu catatan atau doa pribadi untuk disimpan di perangkat ini...">
   <div class="mk-p-actions">
     <button type="button" class="mk-p-btn" onclick="mkPilarCopy()">Salin Ringkasan</button>
     <button type="button" class="mk-p-btn ghost" id="mk-p-audio" onclick="mkPilarAudio()">Putar Melodi Ceria Jingle Kids (115 BPM)</button>
